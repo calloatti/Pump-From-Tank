@@ -1,0 +1,9 @@
+{
+  "Name": "Pump From Tank",
+  "Version": "1.0.0",
+  "Id": "calloatti.pumpfromtank",
+  "MinimumGameVersion": "1.0.12.5",
+  "Description": "Mechanical fluid pumps can now extract water directly from fluid tanks.",
+  "RequiredMods": [{"Id": "Harmony", "MinVersion": "2.4.1"}],
+  "OptionalMods": []
+}
