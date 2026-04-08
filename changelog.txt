@@ -1,2 +1,4 @@
+1.0.1
+Mod merged into Pump To Tank mod, now does nothing
 1.0.0
 Initial release
